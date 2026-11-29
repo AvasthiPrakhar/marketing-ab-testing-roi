@@ -1,0 +1,14 @@
+# Virtual environments & Python cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Raw and processed data files
+data/raw/*.csv
+data/processed/*.parquet
+
+# OS & secrets
+.env
+.DS_Store
+Thumbs.db
